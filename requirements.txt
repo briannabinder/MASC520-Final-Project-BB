@@ -1,0 +1,6 @@
+numpy
+torch
+ema-pytorch
+scipy
+matplotlib
+jupyter
